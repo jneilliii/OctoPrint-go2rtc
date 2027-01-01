@@ -330,6 +330,7 @@ $(function () {
                 new PNotify({
                     title: 'go2rtc error',
                     text: error_message,
+                    text_escape: true,
                     type: 'error',
                     hide: false,
                     buttons: {
